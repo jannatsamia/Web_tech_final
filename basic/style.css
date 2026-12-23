@@ -1,0 +1,20 @@
+div{
+    height:100px;
+    width: 100px;
+    border: 2px solid blue;
+    background-color:  yellow;
+    display: inline-block;
+}
+#box1{
+    position: static;
+    top: 20px;
+    left: 20px;
+}
+#box2{
+    position: fixed;
+}
+#box3{
+    position: sticky;
+    top: 0px;
+    right: 30px;
+}

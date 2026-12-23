@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet" href="admin_style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <h2>🌍 Bhromon Sathi</h2>
+
+        <nav>
+            <a href="admin.html" class="active">Dashboard</a>
+            <a href="#travellers">Travellers</a>
+            <a href="#manageDestinations">Destinations</a>
+            <a href="#manageBookings">Bookings</a>
+        </nav>
+
+        <div class="header-right">
+            <span class="user">👤 Admin</span>
+            <a href="../login.html" class="logout-btn">Logout</a>
+        </div>
+
+    </header>
+
+
+    <main class="dashboard">
+
+        <section class="welcome">
+
+            <p>Welcome Back, Administrator</p>
+            <h2>Admin Dashboard</h2>
+
+            <p>Manage your travel platform from one place.</p>
+
+        </section>
+
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <h3>Total Travellers</h3>
+                <h1>1,250</h1>
+                <p>Registered users</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Bookings</h3>
+                <h1 id="totalBookings">850</h1>
+                <p>All reservations</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Destinations</h3>
+                <h1 id="totalDestinations">24</h1>
+                <p>Available destinations</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending Bookings</h3>
+                <h1 id="pendingBookings">18</h1>
+                <p>Need confirmation</p>
+            </div>
+
+        </section>
+
+
+        <section id="manageBookings">
+
+            <div class="section-title">
+                <h3>Recent Bookings</h3>
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Booking ID</th>
+                            <th>Traveller</th>
+                            <th>Destination</th>
+                            <th>Date</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="bookingTable">
+
+                        <tr>
+                            <td>#BS101</td>
+                            <td>Janntul Naim Samia</td>
+                            <td>Cox's Bazar</td>
+                            <td>20 Nov 2026</td>
+                            <td>৳8,000</td>
+                            <td><span class="status pending">Pending</span></td>
+                            <td>
+                                <button class="approve-btn">Approve</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>#BS102</td>
+                            <td>Mohammad Tahsinur Rahman</td>
+                            <td>Sajek Valley</td>
+                            <td>22 Nov 2026</td>
+                            <td>৳7,800</td>
+                            <td><span class="status approved">Approved</span></td>
+                            <td>
+                                <button class="approve-btn">Approved</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>#BS103</td>
+                            <td>Azfar Hossain Riziq</td>
+                            <td>Sreemangal</td>
+                            <td>25 Nov 2026</td>
+                            <td>৳6,500</td>
+                            <td><span class="status pending">Pending</span></td>
+                            <td>
+                                <button class="approve-btn">Approve</button>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <section id="manageDestinations">
+
+            <div class="section-title">
+                <h3>Manage Destinations</h3>
+            </div>
+
+            <div class="add-destination">
+
+                <input type="text" id="destinationName"
+                placeholder="Enter destination name">
+
+                <input type="text" id="destinationLocation"
+                placeholder="Enter location">
+
+                <button id="addDestination">Add Destination</button>
+
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Destination</th>
+                            <th>Location</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="destinationTable">
+
+                        <tr>
+                            <td>Cox's Bazar</td>
+                            <td>Chattogram</td>
+                            <td><button class="delete-btn">Delete</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>Sajek Valley</td>
+                            <td>Rangamati</td>
+                            <td><button class="delete-btn">Delete</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>Sreemangal</td>
+                            <td>Sylhet</td>
+                            <td><button class="delete-btn">Delete</button></td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <section id="travellers">
+
+            <div class="section-title">
+                <h3>Traveller Management</h3>
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Traveller ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>TR001</td>
+                            <td>Shahria Ahmed</td>
+                            <td>shahria@gmail.com</td>
+                            <td><span class="status approved">Active</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>TR002</td>
+                            <td>Rahim Ahmed</td>
+                            <td>rahim@gmail.com</td>
+                            <td><span class="status approved">Active</span></td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="admin_script.js"></script>
+
+</body>
+</html>

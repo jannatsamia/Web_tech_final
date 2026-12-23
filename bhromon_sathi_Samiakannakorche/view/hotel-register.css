@@ -1,0 +1,142 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #eaf2ff, #f8fbff);
+    margin: 0;
+    padding: 20px;
+    color: #263445;
+}
+
+
+.container {
+    max-width: 520px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.10);
+}
+
+
+h1 {
+    text-align: center;
+    color: #123c69;
+    margin-top: 0;
+    font-size: 32px;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 8px;
+    margin-bottom: 25px;
+    color: #34495e;
+}
+
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+
+input[type="text"],
+input[type="password"],
+textarea {
+    width: 100%;
+    padding: 11px;
+    border: 2px solid #d5dce5;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #168aad;
+}
+
+
+.error {
+    display: block;
+    color: red;
+    font-size: 13px;
+    margin-top: 4px;
+    min-height: 15px;
+}
+
+
+.errorBorder {
+    border-color: red !important;
+}
+
+.successBorder {
+    border-color: green !important;
+}
+
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #123c69;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+button:hover {
+    background-color: #168aad;
+}
+
+.reset-button {
+    background-color: #687789;
+}
+
+.reset-button:hover {
+    background-color: #4d5b6b;
+}
+
+
+#formMessage {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.successMessage {
+    color: green;
+}
+
+
+@media (max-width: 600px) {
+
+    .container {
+        margin: 10px auto;
+        padding: 22px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+}
+
+.account-link {
+    text-align: center;
+    margin-top: 15px;
+}
